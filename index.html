@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime Coin Toss</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">🎉 Prime Coin Toss 🎉</h1>
+    <div class="coin-area">
+      <div id="coin" class="coin">Tap Here</div>
+    </div>
+    <div id="result"></div>
+    <button id="withdrawBtn" class="hidden">💰 Withdrawal</button>
+
+    <div id="withdrawSection" class="hidden">
+      <h2>Join Our Channel</h2>
+      <a href="#" id="channelLink" target="_blank" class="join-btn">👉 Join Channel</a>
+      <input type="text" id="upiId" placeholder="Enter UPI ID">
+      <button id="applyWithdraw">Apply</button>
+    </div>
+
+    <div id="successMessage" class="hidden success">
+      🎉 Withdrawal Apply Successfull 🎉<br>
+      Please Wait 2/4 Hours
+    </div>
+  </div>
+  <canvas id="fireworks"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
